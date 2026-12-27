@@ -1,0 +1,9 @@
+.vs/
+**/bin/
+**/obj/
+**/taikhoan_data.json
+**/khachhang_data.json
+**/lich_data.json
+**/san_data.json
+*.user
+*.suo
